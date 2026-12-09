@@ -11,10 +11,10 @@ options:
 - version: '10.0'
   default: true
   eol: '2028-11-14T00:00:00+00:00'
-  tag: 10.0-r3
-  digest: sha256:bb3f52b31bf8748907f8fc03f7e48dcfd68beb1d61261cba80442b934f856903
-  devTag: 10.0-dev-r3
-  devDigest: sha256:be2e5d03d984e6f2f648eef385d4443d333f7c2c1bbaac8d90e59713cc0f0b79
+  tag: 10.0-r4
+  digest: sha256:296262ee789d1a045e3f7d8522080b1b7d91ab167f3d7b76ea062f370c9e8998
+  devTag: 10.0-dev-r4
+  devDigest: sha256:9f179eb23bffe0ae1b317be58b3a5fdef0fbbd51c340fd2c90c6f13a4335bfa2
 endpoints:
 - name: dotnet
   ports:
